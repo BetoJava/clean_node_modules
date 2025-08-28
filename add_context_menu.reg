@@ -1,0 +1,15 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\CleanNodeModules]
+@="Nettoyer node_modules"
+"Icon"="C:\\Windows\\System32\\imageres.dll,73"
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\CleanNodeModules\command]
+@="\"L:\\Rust\\clean_nodes_modules\\clean_node_modules.bat\" \"%V\""
+
+[HKEY_CLASSES_ROOT\Directory\shell\CleanNodeModules]
+@="Nettoyer node_modules"
+"Icon"="C:\\Windows\\System32\\imageres.dll,73"
+
+[HKEY_CLASSES_ROOT\Directory\shell\CleanNodeModules\command]
+@="\"L:\\Rust\\clean_nodes_modules\\clean_node_modules.bat\" \"%1\""

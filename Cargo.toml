@@ -1,0 +1,7 @@
+[package]
+name = "clean-node-modules"
+version = "1.0.0"
+authors = ["BetoJava"]
+description = "Outil pour supprimer les dossiers node_modules récursivement"
+
+[dependencies]
